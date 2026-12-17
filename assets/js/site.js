@@ -55,7 +55,7 @@
   }
   function paintLanguagePicker(lang){
     if (!langBtn) return;
-    var selected = languageOptions.filter(function(option){ return option.code === lang; })[0] || languageOptions[0];
+    var selected = languageOptions.filter(function(option){ return option.code === lang; })[0] || languageOptions[1];
     langBtn.querySelector('.language-flag').textContent = selected.flag;
     langBtn.querySelector('.language-name').textContent = selected.name;
     langBtn.setAttribute('aria-label', lang === 'en' ? 'Choose language' : lang === 'es' ? 'Elegir idioma' : lang === 'fr' ? 'Choisir la langue' : 'Sprache auswählen');
@@ -144,13 +144,16 @@
     d.addEventListener('pointerdown', function(event){
       if (!languagePicker.contains(event.target)) closeLanguageMenu(false);
     });
+    languagePicker.addEventListener('focusout', function(event){
+      if (event.relatedTarget && !languagePicker.contains(event.relatedTarget)) closeLanguageMenu(false);
+    });
     d.addEventListener('keydown', function(event){
       if (event.key === 'Escape' && !languageMenu.hidden) closeLanguageMenu(true);
     });
   }
   setupLanguagePicker();
   function setLang(lang){
-    if (languages.indexOf(lang) === -1) lang = 'en';
+    if (languages.indexOf(lang) === -1) lang = 'es';
     root.lang = lang;
     d.querySelectorAll('[data-es]').forEach(function(el){
       var spanish = el.getAttribute('data-es');
@@ -194,14 +197,54 @@
       if (openGraphDescription) openGraphDescription.content = pageMetadata.description[lang];
     }
     paintTheme();
+    if (d.getElementById('status')) setStatus();
     try{ localStorage.setItem('mk-lang', lang); }catch(e){}
   }
-  var savedLang = 'en';
-  try{ savedLang = localStorage.getItem('mk-lang') || 'en'; }catch(e){}
+  var savedLang = 'es';
+  try{ savedLang = localStorage.getItem('mk-lang') || 'es'; }catch(e){}
   setLang(savedLang);
-  if (langBtn) langBtn.addEventListener('click', function(){
-    setLang(languages[(languages.indexOf(root.lang) + 1) % languages.length]);
-  });
+
+  /* ---------- MENÚ MÓVIL ---------- */
+  var navRoot = d.querySelector('.nav');
+  var menuBtn = d.getElementById('menuBtn');
+  var navPanel = d.getElementById('navPanel');
+  function menuIsOpen(){
+    return !!(navRoot && navRoot.classList.contains('nav-open'));
+  }
+  function setMenu(open, returnFocus){
+    if (!navRoot || !menuBtn) return;
+    navRoot.classList.toggle('nav-open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+    if (!open){
+      closeLanguageMenu(false);
+      if (returnFocus) menuBtn.focus();
+    }
+  }
+  if (menuBtn && navPanel){
+    menuBtn.addEventListener('click', function(){
+      setMenu(!menuIsOpen(), false);
+    });
+    navPanel.addEventListener('click', function(event){
+      var link = event.target.closest ? event.target.closest('a') : null;
+      if (link && window.matchMedia('(max-width: 1199px)').matches) setMenu(false, false);
+    });
+    d.addEventListener('pointerdown', function(event){
+      if (menuIsOpen() && navRoot && !navRoot.contains(event.target)) setMenu(false, false);
+    });
+    navRoot.addEventListener('focusout', function(event){
+      if (!menuIsOpen()) return;
+      if (event.relatedTarget && !navRoot.contains(event.relatedTarget)) setMenu(false, false);
+    });
+    d.addEventListener('keydown', function(event){
+      if (event.key !== 'Escape' || !menuIsOpen()) return;
+      if (languageMenu && !languageMenu.hidden) return;
+      event.preventDefault();
+      setMenu(false, true);
+    }, true);
+    window.addEventListener('resize', function(){
+      if (window.innerWidth >= 1200 && menuIsOpen()) setMenu(false, false);
+    });
+  }
 
   /* ---------- NAVEGACIÓN MULTIPÁGINA ---------- */
   var currentPage = d.body.getAttribute('data-current-page') || 'inicio';
@@ -270,30 +313,51 @@
       fr: open ? 'Ouvert actuellement' : 'Fermé actuellement',
       de: open ? 'Jetzt geöffnet' : 'Jetzt geschlossen'
     };
-    txt.textContent = statusText[root.lang] || statusText.en;
+    txt.textContent = statusText[root.lang] || statusText.es;
   }
   setStatus();
   setInterval(function(){ setStatus(); }, 60000);
 
   /* ---------- TABS CARTA ---------- */
   var tabs = [].slice.call(d.querySelectorAll('.tab'));
-  tabs.forEach(function(tab){
-    tab.addEventListener('click', function(){
+  if (tabs.length){
+    var selectTab = function(tab, moveFocus){
+      var target = null;
       tabs.forEach(function(t){
+        var selected = t === tab;
+        t.setAttribute('aria-selected', String(selected));
+        t.tabIndex = selected ? 0 : -1;
         var panel = d.getElementById(t.getAttribute('aria-controls'));
-        t.setAttribute('aria-selected', 'false');
-        if (panel) panel.hidden = true;
+        if (panel){
+          panel.hidden = !selected;
+          if (selected) target = panel;
+        }
       });
-      tab.setAttribute('aria-selected', 'true');
-      var target = d.getElementById(tab.getAttribute('aria-controls'));
       if (target){
-        target.hidden = false;
         target.style.animation = 'none';
         void target.offsetWidth;
         target.style.animation = '';
+        if (moveFocus) target.focus({preventScroll: true});
       }
+    };
+    tabs.forEach(function(tab){
+      tab.addEventListener('click', function(){ selectTab(tab, false); });
+      tab.addEventListener('keydown', function(event){
+        var index = tabs.indexOf(tab);
+        var nextIndex = null;
+        if (event.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+        else if (event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === 'Home') nextIndex = 0;
+        else if (event.key === 'End') nextIndex = tabs.length - 1;
+        if (nextIndex === null) return;
+        event.preventDefault();
+        selectTab(tabs[nextIndex], false);
+        tabs[nextIndex].focus();
+      });
     });
-  });
+    var initialTab = tabs.filter(function(tab){ return tab.getAttribute('aria-selected') === 'true'; })[0] || tabs[0];
+    selectTab(initialTab, false);
+  }
 
   /* ---------- SPOTLIGHT EN TARJETAS ---------- */
   if (matchMedia('(hover:hover) and (pointer:fine)').matches){
@@ -307,20 +371,55 @@
   }
 
   /* ---------- COTIZACIÓN MAYORISTAS ---------- */
-  var quoteBtn = d.getElementById('quoteBtn');
-  if (quoteBtn){
-    quoteBtn.addEventListener('click', function(e){
+  var quoteForm = d.getElementById('quoteForm');
+  if (quoteForm){
+    quoteForm.addEventListener('submit', function(e){
       e.preventDefault();
-      var g = function(id){ var el = d.getElementById(id); return el ? el.value.trim() : ''; };
+      var data = new FormData(quoteForm);
+      var g = function(name){
+        var value = data.get(name);
+        return value ? String(value).trim() : '';
+      };
       var msg = 'Cotización Mi Kcao\n'
-        + 'Nombre: ' + g('q-nombre') + '\n'
-        + 'Empresa: ' + g('q-empresa') + '\n'
-        + 'País: ' + g('q-pais') + '\n'
-        + 'Producto: ' + g('q-producto') + '\n'
-        + 'Cantidad: ' + g('q-cantidad') + '\n'
-        + 'Mensaje: ' + g('q-mensaje');
+        + 'Nombre: ' + g('nombre') + '\n'
+        + 'Empresa: ' + g('empresa') + '\n'
+        + 'País: ' + g('pais') + '\n'
+        + 'Producto: ' + g('producto') + '\n'
+        + 'Cantidad: ' + g('cantidad') + '\n'
+        + 'Mensaje: ' + g('mensaje');
       window.open('https://wa.me/51991127756?text=' + encodeURIComponent(msg), '_blank', 'noopener');
     });
+  }
+
+  /* ---------- CARRUSEL DE PLATAFORMAS ---------- */
+  var marqueeToggle = d.getElementById('marqueeToggle');
+  var partnersMarquee = d.querySelector('.partners-marquee');
+  if (marqueeToggle && partnersMarquee){
+    marqueeToggle.addEventListener('click', function(){
+      var paused = partnersMarquee.classList.toggle('is-paused');
+      marqueeToggle.setAttribute('aria-pressed', String(paused));
+    });
+  }
+
+  /* ---------- SEGUNDA IMAGEN DEL HERO (DIFERIDA) ---------- */
+  var heroDeferred = d.querySelector('.hero-photo-2 img[data-src]');
+  if (heroDeferred){
+    var loadHeroDeferred = function(){
+      if (!heroDeferred) return;
+      var srcset = heroDeferred.getAttribute('data-srcset');
+      var src = heroDeferred.getAttribute('data-src');
+      if (srcset) heroDeferred.setAttribute('srcset', srcset);
+      if (src) heroDeferred.setAttribute('src', src);
+      heroDeferred.removeAttribute('data-src');
+      heroDeferred.removeAttribute('data-srcset');
+      heroDeferred = null;
+    };
+    var scheduleHeroDeferred = function(){
+      if ('requestIdleCallback' in window) requestIdleCallback(loadHeroDeferred, { timeout: 2500 });
+      else setTimeout(loadHeroDeferred, 1500);
+    };
+    if (d.readyState === 'complete') scheduleHeroDeferred();
+    else window.addEventListener('load', scheduleHeroDeferred, { once: true });
   }
 
   /* ---------- INIT ---------- */

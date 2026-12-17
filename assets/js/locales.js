@@ -1992,114 +1992,114 @@ window.MiKcaoLocaleData = {
   "pageMetadata": {
     "inicio": {
       "title": {
-        "en": "Mi Kcao | Chocolate & rooftop café in Arequipa",
+        "en": "Mi Kcao | Craft chocolate & rooftop café in Arequipa",
         "es": "Mi Kcao | Chocolatería y cafetería rooftop en Arequipa",
         "fr": "Mi Kcao | Chocolaterie et café en terrasse à Arequipa",
-        "de": "Mi Kcao | Chocolaterie und Dachterrassencafé in Arequipa"
+        "de": "Mi Kcao | Schokolade & Dachterrassencafé in Arequipa"
       },
       "description": {
-        "en": "Organic coffee and chocolate from our Cusco farm, served on a rooftop in Arequipa.",
-        "es": "Café y chocolate orgánico de nuestra finca en Cusco, en una terraza en Arequipa.",
-        "fr": "Café et chocolat biologiques de notre ferme à Cusco, servis sur une terrasse à Arequipa.",
-        "de": "Bio-Kaffee und Schokolade von unserem Hof in Cusco, serviert auf einer Dachterrasse in Arequipa."
+        "en": "Organic coffee and chocolate from our farm in Cusco, served on a rooftop with views of El Misti in central Arequipa.",
+        "es": "Café y chocolate orgánico de nuestra finca en Cusco, servidos en una terraza con vistas al Misti, en el centro de Arequipa.",
+        "fr": "Café et chocolat biologiques de notre ferme à Cusco, servis sur une terrasse avec vue sur le Misti, au centre d'Arequipa.",
+        "de": "Bio-Kaffee und Schokolade von unserem Hof in Cusco, serviert auf einer Dachterrasse mit Blick auf den Misti im Zentrum von Arequipa."
       }
     },
     "cafeteria-rooftop": {
       "title": {
-        "en": "Rooftop café | Mi Kcao",
-        "es": "Cafetería Rooftop | Mi Kcao",
-        "fr": "Café sur le toit | Mi Kcao",
-        "de": "Café auf der Dachterrasse | Mi Kcao"
+        "en": "Rooftop café in Arequipa | Coffee & chocolate – Mi Kcao",
+        "es": "Cafetería rooftop en Arequipa | Café y chocolate Mi Kcao",
+        "fr": "Café en terrasse à Arequipa | Café et chocolat Mi Kcao",
+        "de": "Dachterrassencafé in Arequipa | Kaffee & Schokolade – Mi Kcao"
       },
       "description": {
-        "en": "Coffee, chocolate and a rooftop experience in Arequipa.",
-        "es": "Café, chocolate y una experiencia rooftop en Arequipa.",
-        "fr": "Café, chocolat et expérience en terrasse à Arequipa.",
-        "de": "Kaffee, Schokolade und ein Dachterrassenerlebnis in Arequipa."
+        "en": "Specialty coffee, Chuncho chocolate, breakfast, pizza and cocktails on a rooftop with Misti views. Vegan and gluten-free options in Arequipa.",
+        "es": "Café de especialidad, chocolate Chuncho, desayunos, pizzas y cócteles en una terraza con vista al Misti. Opciones veganas y sin gluten.",
+        "fr": "Café de spécialité, chocolat Chuncho, petits-déjeuners, pizzas et cocktails sur une terrasse avec vue sur le Misti. Options véganes et sans gluten.",
+        "de": "Spezialitätenkaffee, Chuncho-Schokolade, Frühstück, Pizza und Cocktails auf einer Dachterrasse mit Misti-Blick. Vegane und glutenfreie Optionen."
       }
     },
     "carta": {
       "title": {
-        "en": "Menu | Mi Kcao",
-        "es": "Carta | Mi Kcao",
-        "fr": "Carte | Mi Kcao",
-        "de": "Speisekarte | Mi Kcao"
+        "en": "Menu | Coffee, chocolate & breakfast in Arequipa – Mi Kcao",
+        "es": "Carta | Café, chocolate y desayunos en Arequipa – Mi Kcao",
+        "fr": "Carte | Café, chocolat et brunch à Arequipa – Mi Kcao",
+        "de": "Speisekarte in Arequipa | Kaffee, Kakao & Frühstück – Mi Kcao"
       },
       "description": {
-        "en": "Explore the Mi Kcao Chocolates y Café menu.",
-        "es": "Consulta la carta de Mi Kcao Chocolates y Café.",
-        "fr": "Découvrez la carte de Mi Kcao Chocolates y Café.",
-        "de": "Entdecken Sie die Speisekarte von Mi Kcao Chocolates y Café."
+        "en": "Specialty coffee, Chuncho chocolate, breakfasts, pizzas, desserts and cocktails. See prices, hours and vegan options at Mi Kcao, Arequipa.",
+        "es": "Café de especialidad, chocolate Chuncho, desayunos, pizzas, postres y cócteles. Consulta precios, horarios y opciones veganas de Mi Kcao en Arequipa.",
+        "fr": "Café de spécialité, chocolat Chuncho, petits-déjeuners, pizzas, desserts et cocktails. Tarifs, horaires et options véganes de Mi Kcao à Arequipa.",
+        "de": "Spezialitätenkaffee, Chuncho-Schokolade, Frühstück, Pizza, Desserts und Cocktails. Preise, Öffnungszeiten und vegane Optionen bei Mi Kcao in Arequipa."
       }
     },
     "contacto": {
       "title": {
-        "en": "Contact | Mi Kcao",
-        "es": "Contacto | Mi Kcao",
-        "fr": "Contact | Mi Kcao",
-        "de": "Kontakt | Mi Kcao"
+        "en": "Contact & reservations | Mi Kcao rooftop, Arequipa",
+        "es": "Contacto y reservas | Mi Kcao rooftop en Arequipa",
+        "fr": "Contact et réservations | Mi Kcao à Arequipa",
+        "de": "Kontakt & Reservierungen | Mi Kcao in Arequipa"
       },
       "description": {
-        "en": "Contact Mi Kcao Chocolates y Café in Arequipa.",
-        "es": "Contacta con Mi Kcao Chocolates y Café en Arequipa.",
-        "fr": "Contactez Mi Kcao Chocolates y Café à Arequipa.",
-        "de": "Kontaktieren Sie Mi Kcao Chocolates y Café in Arequipa."
+        "en": "Book a table or chocolate workshop, ask about the farm stay or place an order on WhatsApp. Address, map and opening hours in Arequipa.",
+        "es": "Reserva tu mesa o taller de chocolate, consulta la finca o pide tu pedido por WhatsApp. Dirección, mapa y horarios de Mi Kcao en Arequipa.",
+        "fr": "Réservez une table ou un atelier chocolat, renseignez-vous sur la ferme ou commandez sur WhatsApp. Adresse, carte et horaires à Arequipa.",
+        "de": "Buchen Sie einen Tisch oder Schokoladenworkshop, fragen Sie nach dem Hofaufenthalt oder bestellen Sie per WhatsApp. Adresse, Karte und Öffnungszeiten."
       }
     },
     "finca-organica": {
       "title": {
-        "en": "Organic farm | Mi Kcao",
-        "es": "Finca orgánica | Mi Kcao",
-        "fr": "Ferme biologique | Mi Kcao",
-        "de": "Bio-Bauernhof | Mi Kcao"
+        "en": "Organic farm in Cusco | Chuncho cacao & coffee – Mi Kcao",
+        "es": "Finca orgánica en Cusco | Café y cacao Chuncho – Mi Kcao",
+        "fr": "Ferme biologique à Cusco | Cacao Chuncho et café – Mi Kcao",
+        "de": "Bio-Hof in Cusco | Chuncho-Kakao & Kaffee – Mi Kcao"
       },
       "description": {
-        "en": "Discover the farm, its crops and Mi Kcao’s origins.",
-        "es": "Conoce la finca, los cultivos y el origen de Mi Kcao.",
-        "fr": "Découvrez la ferme, ses cultures et les origines de Mi Kcao.",
-        "de": "Entdecken Sie den Hof, seine Nutzpflanzen und die Ursprünge von Mi Kcao."
+        "en": "Discover Sauro and Elmer's farm in Santa Teresa, Cusco: native Chuncho cacao, shade-grown coffee, diverse crops and farm stays.",
+        "es": "Conoce la finca de Sauro y Elmer en Santa Teresa, Cusco: cacao Chuncho nativo, café bajo sombra, cultivos diversos y turismo vivencial.",
+        "fr": "Découvrez la ferme de Sauro et Elmer à Santa Teresa, Cusco : cacao Chuncho natif, café d’ombre, cultures variées et séjours à la ferme.",
+        "de": "Entdecken Sie den Hof von Sauro und Elmer in Santa Teresa, Cusco: einheimischer Chuncho-Kakao, Schattenkaffee, vielfältige Kulturen und Hofaufenthalte."
       }
     },
     "mayoristas": {
       "title": {
-        "en": "Wholesale | Mi Kcao",
-        "es": "Mayoristas | Mi Kcao",
-        "fr": "Vente en gros | Mi Kcao",
-        "de": "Großhandel | Mi Kcao"
+        "en": "Wholesale coffee & cacao | Mi Kcao – Cusco & Arequipa",
+        "es": "Café y cacao al por mayor | Mi Kcao – Cusco y Arequipa",
+        "fr": "Café et cacao en gros | Mi Kcao – Cusco et Arequipa",
+        "de": "Kaffee & Kakao im Großhandel | Mi Kcao – Cusco & Arequipa"
       },
       "description": {
-        "en": "Information and quote requests for wholesale orders.",
-        "es": "Información y solicitud de cotización para compras mayoristas.",
-        "fr": "Informations et demandes de devis pour les achats en gros.",
-        "de": "Informationen und Angebotsanfragen für Großhandelsbestellungen."
+        "en": "Buy organic coffee, Chuncho cacao, nibs, cacao paste and butter wholesale. Prices, minimum orders and WhatsApp quotes from Cusco.",
+        "es": "Compra café orgánico, cacao Chuncho, nibs, pasta y manteca de cacao al por mayor. Precios, pedidos mínimos y cotización por WhatsApp.",
+        "fr": "Achetez café bio, cacao Chuncho, éclats, pâte et beurre de cacao en gros. Prix, commandes minimales et devis sur WhatsApp depuis Cusco.",
+        "de": "Kaufen Sie Bio-Kaffee, Chuncho-Kakao, Nibs, Kakaopaste und Kakaobutter im Großhandel. Preise, Mindestmengen und Angebote per WhatsApp."
       }
     },
     "nosotros": {
       "title": {
-        "en": "About us | Mi Kcao",
-        "es": "Nosotros | Mi Kcao",
-        "fr": "À propos | Mi Kcao",
-        "de": "Über uns | Mi Kcao"
+        "en": "About us | The story and origin of Mi Kcao",
+        "es": "Nosotros | Historia y origen de Mi Kcao en Cusco",
+        "fr": "À propos | Histoire et origine de Mi Kcao",
+        "de": "Über uns | Geschichte und Herkunft von Mi Kcao"
       },
       "description": {
-        "en": "The story, mission and values of Mi Kcao.",
-        "es": "La historia, misión y valores de Mi Kcao.",
-        "fr": "L’histoire, la mission et les valeurs de Mi Kcao.",
-        "de": "Die Geschichte, Mission und Werte von Mi Kcao."
+        "en": "Mi Kcao began on Sauro's family farm in Santa Teresa, Cusco. Read our story, mission, values and coffee and cacao value chain.",
+        "es": "Mi Kcao nace en la finca familiar de Sauro en Santa Teresa, Cusco. Conoce la historia, misión, valores y cadena de valor de nuestro café y cacao.",
+        "fr": "Mi Kcao est né dans la ferme familiale de Sauro à Santa Teresa, Cusco. Découvrez notre histoire, notre mission, nos valeurs et notre filière.",
+        "de": "Mi Kcao entstand auf Sauros Familienhof in Santa Teresa, Cusco. Lesen Sie unsere Geschichte, Mission, Werte und die Wertschöpfungskette von Kaffee und Kakao."
       }
     },
     "taller-cacao-chuncho": {
       "title": {
-        "en": "Chuncho cacao workshop | Mi Kcao",
-        "es": "Taller de cacao Chuncho | Mi Kcao",
-        "fr": "Atelier de cacao Chuncho | Mi Kcao",
-        "de": "Chuncho-Kakao-Workshop | Mi Kcao"
+        "en": "Chuncho chocolate workshop in Arequipa | Mi Kcao",
+        "es": "Taller de chocolate Chuncho en Arequipa | Mi Kcao",
+        "fr": "Atelier chocolat Chuncho à Arequipa | Mi Kcao",
+        "de": "Chuncho-Schokoladenworkshop in Arequipa | Mi Kcao"
       },
       "description": {
-        "en": "A hands-on experience discovering Chuncho cacao.",
-        "es": "Una experiencia práctica para descubrir el cacao Chuncho.",
-        "fr": "Une expérience pratique pour découvrir le cacao Chuncho.",
-        "de": "Ein praktischer Workshop, bei dem Sie Chuncho-Kakao entdecken."
+        "en": "A 2.5-hour sensory workshop with Chuncho cacao from Ivochote. Materials, tasting and your own chocolate bar included. S/120 per person.",
+        "es": "Taller sensorial de 2 h 30 con cacao Chuncho de Ivochote. Incluye materiales, degustación y tu propia barra de chocolate. S/120 por persona.",
+        "fr": "Atelier sensoriel de 2 h 30 avec du cacao Chuncho d'Ivochote. Matériel, dégustation et votre propre tablette inclus. S/120 par personne.",
+        "de": "Sensorischer Workshop mit Chuncho-Kakao aus Ivochote. Materialien, Verkostung und Ihre eigene Schokoladentafel inklusive. S/120 pro Person."
       }
     },
     "taller-superalimentos": {
@@ -2118,44 +2118,44 @@ window.MiKcaoLocaleData = {
     },
     "talleres": {
       "title": {
-        "en": "Workshops | Mi Kcao",
-        "es": "Talleres | Mi Kcao",
-        "fr": "Ateliers | Mi Kcao",
-        "de": "Workshops | Mi Kcao"
+        "en": "Chocolate workshops in Arequipa | Mi Kcao",
+        "es": "Talleres de chocolate en Arequipa | Mi Kcao",
+        "fr": "Ateliers de chocolat à Arequipa | Mi Kcao",
+        "de": "Schokoladen-Workshops in Arequipa | Mi Kcao"
       },
       "description": {
-        "en": "Hands-on chocolate workshop with Chuncho cacao in Arequipa.",
-        "es": "Taller práctico de chocolate con cacao Chuncho en Arequipa.",
-        "fr": "Atelier pratique de chocolat au cacao Chuncho à Arequipa.",
-        "de": "Praktischer Schokoladenworkshop mit Chuncho-Kakao in Arequipa."
+        "en": "Learn from bean to bar with native Chuncho cacao. Daily workshops in Spanish and English at Mi Kcao's rooftop in Arequipa. Book your spot.",
+        "es": "Aprende del grano a la barra con cacao Chuncho nativo. Talleres diarios en español e inglés en el rooftop de Mi Kcao, Arequipa. Reserva tu cupo.",
+        "fr": "Apprenez de la fève à la tablette avec le cacao Chuncho. Ateliers quotidiens en espagnol et anglais sur la terrasse de Mi Kcao, Arequipa.",
+        "de": "Lernen Sie den Weg von der Bohne zur Tafel mit einheimischem Chuncho-Kakao. Täglich Workshops auf Spanisch und Englisch auf Mi Kcao’s Dachterrasse."
       }
     },
     "tienda": {
       "title": {
-        "en": "Shop | Mi Kcao",
-        "es": "Tienda | Mi Kcao",
-        "fr": "Boutique | Mi Kcao",
-        "de": "Shop | Mi Kcao"
+        "en": "Shop | Organic coffee & chocolate NUNA – Mi Kcao",
+        "es": "Tienda | Café y chocolate orgánico NUNA – Mi Kcao",
+        "fr": "Boutique | Café et chocolat bio NUNA – Mi Kcao",
+        "de": "Shop | Bio-Kaffee & Schokolade NUNA – Mi Kcao"
       },
       "description": {
-        "en": "Cacao and coffee products from Mi Kcao.",
-        "es": "Productos de cacao y café de Mi Kcao.",
-        "fr": "Produits à base de cacao et de café de Mi Kcao.",
-        "de": "Kakao- und Kaffeeprodukte von Mi Kcao."
+        "en": "Organic coffee, craft chocolate bars, cacao paste, honey and peanut butter from Mi Kcao. Order on WhatsApp with delivery in Arequipa.",
+        "es": "Café orgánico, barras de chocolate artesanal, pasta de cacao, miel y mantequilla de maní de Mi Kcao. Pedidos por WhatsApp con delivery en Arequipa.",
+        "fr": "Café bio, tablettes de chocolat artisanal, pâte de cacao, miel et beurre de cacahuète de Mi Kcao. Commandez sur WhatsApp, livraison à Arequipa.",
+        "de": "Bio-Kaffee, handwerkliche Schokoladentafeln, Kakaopaste, Honig und Erdnussbutter von Mi Kcao. Bestellung per WhatsApp mit Lieferung in Arequipa."
       }
     },
     "turismo-vivencial": {
       "title": {
-        "en": "Farm stay | Mi Kcao",
-        "es": "Turismo vivencial | Mi Kcao",
-        "fr": "Séjour à la ferme | Mi Kcao",
-        "de": "Aufenthalt auf dem Bauernhof | Mi Kcao"
+        "en": "Farm stay in Santa Teresa, Cusco | Mi Kcao",
+        "es": "Turismo vivencial en Santa Teresa, Cusco | Mi Kcao",
+        "fr": "Séjour à la ferme à Santa Teresa, Cusco | Mi Kcao",
+        "de": "Aufenthalt auf dem Bauernhof in Santa Teresa, Cusco | Mi Kcao"
       },
       "description": {
-        "en": "Farm-stay experiences connected to the land and its culture.",
-        "es": "Experiencias de turismo vivencial conectadas con la finca y su cultura.",
-        "fr": "Des séjours à la ferme au plus près de la terre et de sa culture.",
-        "de": "Erlebnisse auf dem Bauernhof, verbunden mit dem Land und seiner Kultur."
+        "en": "Stay on a family farm three hours from Machu Picchu: private room, local meals and hands-on coffee and cacao experiences. US$ 50 per night.",
+        "es": "Vive la finca con una familia campesina a 3 horas de Machu Picchu: habitación privada, comidas locales y experiencias con café y cacao. US$ 50 por noche.",
+        "fr": "Séjournez dans une ferme familiale à 3 heures du Machu Picchu : chambre privée, repas locaux et expériences café et cacao. 50 US$ par nuit.",
+        "de": "Übernachten Sie auf einem Familienhof drei Stunden vom Machu Picchu entfernt: Privatzimmer, lokale Mahlzeiten und Kaffee- und Kakaoerlebnisse. 50 US$ pro Nacht."
       }
     }
   }
